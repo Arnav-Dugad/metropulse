@@ -20,7 +20,7 @@ live train positions, so the only *Live* times come from your own phone's GPS wh
 |---|---|---|---|---|
 | Agra | 1 | 6 | First and last trains only: no headways published, so no departure times are shown | OpenStreetMap + operator timetables |
 | Ahmedabad – Gandhinagar | 4 | 53 | Approximate: modelled from published first/last trains and headways; some days show times unavailable | OpenStreetMap + operator timetables |
-| Bengaluru | 3 | 83 | Scheduled (estimated): official departures, per-station times modelled | [ODbL-1.0](https://github.com/Vonter/bmrcl-gtfs) |
+| Bengaluru | 4 | 88 | Scheduled (estimated): official departures, per-station times modelled | [ODbL-1.0](https://github.com/Vonter/bmrcl-gtfs) |
 | Bhopal | 1 | 8 | Approximate: modelled from published first/last trains and headways | OpenStreetMap + operator timetables |
 | Chennai | 4 | 52 | Approximate: modelled from published first/last trains and headways | OpenStreetMap + operator timetables |
 | Delhi | 11 | 253 | First and last trains only: no headways published, so no departure times are shown | OpenStreetMap + operator timetables |
@@ -36,7 +36,7 @@ live train positions, so the only *Live* times come from your own phone's GPS wh
 | London | 16 | 318 | Approximate: modelled from published first/last trains and headways | OpenStreetMap + operator timetables |
 | Lucknow | 1 | 21 | Approximate: modelled from published first/last trains and headways; some days show times unavailable | OpenStreetMap + operator timetables |
 | Meerut | 1 | 12 | First and last trains only: no headways published, so no departure times are shown | OpenStreetMap + operator timetables |
-| Mumbai | 6 | 78 | Approximate: modelled from published first/last trains and headways; some days show times unavailable | OpenStreetMap + operator timetables |
+| Mumbai | 6 | 80 | Approximate: modelled from published first/last trains and headways; some days show times unavailable | OpenStreetMap + operator timetables |
 | Nagpur | 2 | 37 | Approximate: modelled from published first/last trains and headways; some days show times unavailable | OpenStreetMap + operator timetables |
 | Navi Mumbai | 1 | 11 | Approximate: modelled from published first/last trains and headways | OpenStreetMap + operator timetables |
 | New York | 29 | 496 | Scheduled: official timetable with per-station times | [MTA data feed terms and conditions (https://www.mta.info/developers/terms-and-conditions, updated 2024-03-13)](https://www.mta.info/developers) |

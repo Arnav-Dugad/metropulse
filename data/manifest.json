@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-10-30T08:18:31Z",
+  "generated_at": "2026-12-07T14:32:57Z",
   "cities": [
     {
       "id": "agra",
       "name": "Agra",
       "state": "Uttar Pradesh",
       "country": "India",
-      "version": 202610300801,
+      "version": 202612071331,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "none",
@@ -24,7 +24,7 @@
         78.07
       ],
       "size": 147456,
-      "sha256": "ac9c0458ef57e5805391a67dcb930dd8609261f9cc4c59f88e780aaf771308d8",
+      "sha256": "6afef15399d7fd125f173d76ee8a6085a11ad9694c3d9f35c4607cf597449084",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/agra.db"
     },
     {
@@ -32,7 +32,7 @@
       "name": "Ahmedabad – Gandhinagar",
       "state": "Gujarat",
       "country": "India",
-      "version": 202610300801,
+      "version": 202612071335,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "partial",
@@ -49,7 +49,7 @@
         72.7
       ],
       "size": 208896,
-      "sha256": "24ce86f90f1c236904369ca2b8e6da080b332f7a08da7a3566c969e36ca64c48",
+      "sha256": "308fa3fb8a95df204640d74edc40a5a9101bb4e52b38f1d5b34c8b9774839b0d",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/ahmedabad.db"
     },
     {
@@ -57,15 +57,15 @@
       "name": "Bengaluru",
       "state": "Karnataka",
       "country": "India",
-      "version": 202610300801,
+      "version": 202612071337,
       "schema_version": 1,
       "quality": "estimated",
       "timetable": "full",
-      "lines": 3,
-      "stations": 83,
+      "lines": 4,
+      "stations": 88,
       "center": [
-        12.9538,
-        77.59477
+        12.95063,
+        77.59496
       ],
       "bbox": [
         12.81,
@@ -73,17 +73,17 @@
         13.06,
         77.76
       ],
-      "size": 598016,
-      "sha256": "0cbdf3ef612a14effb59b74044424d24abcf7002351f8b69956b96453accc548",
+      "size": 659456,
+      "sha256": "716155b22f828cb6ff63645dd7461b45b38640354bc3d6ad16d14cd40a537bf8",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/bengaluru.db",
-      "valid_until": 20270817
+      "valid_until": 20271205
     },
     {
       "id": "bhopal",
       "name": "Bhopal",
       "state": "Madhya Pradesh",
       "country": "India",
-      "version": 202610300801,
+      "version": 202612071340,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "unknown",
@@ -100,7 +100,7 @@
         77.48
       ],
       "size": 147456,
-      "sha256": "b14075f3971f159df84ca5f1d2fa84f37436e7cbf32f7557657eb906c6e9ad28",
+      "sha256": "524121761e9ba8984bf36e4ea2bca40dd4d1e6ed9ad4958f3ca7fe83dbe6607b",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/bhopal.db"
     },
     {
@@ -133,7 +133,7 @@
       "name": "Delhi",
       "state": "Delhi NCR",
       "country": "India",
-      "version": 202610300801,
+      "version": 202612071347,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "none",
@@ -150,7 +150,7 @@
         77.42
       ],
       "size": 364544,
-      "sha256": "1fdb3c657d9f3f770242b4242eaabc309f58b72e92a96864f2c683ce01535ea5",
+      "sha256": "3ad2b4711fecd406b1eff3169815b15c316ad8f3f4f1e2948e30addfabaac9b2",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/delhi.db"
     },
     {
@@ -183,7 +183,7 @@
       "name": "Dubai",
       "state": "Dubai",
       "country": "United Arab Emirates",
-      "version": 202610300801,
+      "version": 202612071352,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "none",
@@ -200,7 +200,7 @@
         55.41
       ],
       "size": 180224,
-      "sha256": "03b7e657eb9b99be1c978674df1824d3108d6727ea350f4009039c6f9f736e44",
+      "sha256": "3729715bc41b1eaf7e30cecd2b1982bbcf01d28f30af05957440d74f121a03df",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/dubai.db"
     },
     {
@@ -208,7 +208,7 @@
       "name": "Gurugram",
       "state": "Haryana",
       "country": "India",
-      "version": 202610300801,
+      "version": 202612071354,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "full",
@@ -225,7 +225,7 @@
         77.12
       ],
       "size": 184320,
-      "sha256": "6d5982169920e3525469a3293a147c0be529bac97b3d0a69443e1ae50b0b7df2",
+      "sha256": "30fc6af677478f5c4b06225ed869044c411f9d591a70e938cc295fe3d0a3a9d6",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/gurugram.db"
     },
     {
@@ -259,7 +259,7 @@
       "name": "Indore",
       "state": "Madhya Pradesh",
       "country": "India",
-      "version": 202610300801,
+      "version": 202612071355,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "unknown",
@@ -276,7 +276,7 @@
         75.92
       ],
       "size": 147456,
-      "sha256": "ab983d491f7dc91f8d113c25773246f541675207db1633e4907c56d4552c50a4",
+      "sha256": "ad6f38ccb714c07ffc05f106a87bfab3cc0b6ba6abbd120059d64f99571d3539",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/indore.db"
     },
     {
@@ -284,7 +284,7 @@
       "name": "Jaipur",
       "state": "Rajasthan",
       "country": "India",
-      "version": 202610300804,
+      "version": 202612071356,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "full",
@@ -301,7 +301,7 @@
         75.85
       ],
       "size": 155648,
-      "sha256": "fd3812916611d403a5a752658394661ae1c4c9780399162891176dfb3692f8c0",
+      "sha256": "678e790dda7b642035720e1f745526a7773d96e11523c4772e24e1716562e668",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/jaipur.db"
     },
     {
@@ -309,7 +309,7 @@
       "name": "Kanpur",
       "state": "Uttar Pradesh",
       "country": "India",
-      "version": 202610300807,
+      "version": 202612071358,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "partial",
@@ -326,7 +326,7 @@
         80.37
       ],
       "size": 159744,
-      "sha256": "c76f7f4f94310c22aab054a96fc1614a18c688c84ea43ffee7cc921b995e6683",
+      "sha256": "c01d173d699ac6fdbd9d1771f3c353dc845bdb74e82f7a4c56fbf9ed42eb2892",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/kanpur.db"
     },
     {
@@ -334,7 +334,7 @@
       "name": "Kochi",
       "state": "Kerala",
       "country": "India",
-      "version": 202610300808,
+      "version": 202612071400,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "full",
@@ -351,7 +351,7 @@
         76.36
       ],
       "size": 172032,
-      "sha256": "706c88d78393dc9094dcd2dbfd233116003153e255b091ad700373687f15e3fc",
+      "sha256": "0eb806f2e53aa14f08a78c98ecb574f428b55f67dab06fed81c9311c807a58fa",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/kochi.db"
     },
     {
@@ -359,7 +359,7 @@
       "name": "Kolkata",
       "state": "West Bengal",
       "country": "India",
-      "version": 202610300808,
+      "version": 202612071402,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "full",
@@ -376,7 +376,7 @@
         88.44
       ],
       "size": 282624,
-      "sha256": "dfa8fd38e30446896fda0270e514ebfe382d8568bf41e1805253c5def99bee4e",
+      "sha256": "489fb22d5fa47fe383c419e6646e87db5dd645531706b5d3700e1a243e32f01c",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/kolkata.db"
     },
     {
@@ -384,7 +384,7 @@
       "name": "London",
       "state": "England",
       "country": "United Kingdom",
-      "version": 202610300746,
+      "version": 202612071407,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "full",
@@ -401,7 +401,7 @@
         0.26
       ],
       "size": 2318336,
-      "sha256": "0d3e99fd1a8158e70e524c3251c45bd1b7947e9f47d29cbf05de4bcc3f08336a",
+      "sha256": "44d958c1f7a29e6c6a9a759de4e0ee6a7265b0c3c40f55712621824a9ae91624",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/london.db"
     },
     {
@@ -409,7 +409,7 @@
       "name": "Lucknow",
       "state": "Uttar Pradesh",
       "country": "India",
-      "version": 202610300809,
+      "version": 202612071410,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "partial",
@@ -426,7 +426,7 @@
         81.01
       ],
       "size": 159744,
-      "sha256": "c8e8e050d94b294e6b07fd5bd551a942c0ae8da31f5cbff4ddd3ee23c8ec2e63",
+      "sha256": "8e527c711dfd67f1e92dc8a63c64e972ba4d185ae6193802645e27e413a5515f",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/lucknow.db"
     },
     {
@@ -434,7 +434,7 @@
       "name": "Meerut",
       "state": "Uttar Pradesh",
       "country": "India",
-      "version": 202610300810,
+      "version": 202612071412,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "none",
@@ -451,7 +451,7 @@
         77.74
       ],
       "size": 147456,
-      "sha256": "641831448cab3a559c4178486189d17aaef2b62ebaad44ea356cdd6e573afa3b",
+      "sha256": "2ad971afe59dcc194497234dd80ee1e49da81d07f79c690dbd209a21c2d207f8",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/meerut.db"
     },
     {
@@ -459,15 +459,15 @@
       "name": "Mumbai",
       "state": "Maharashtra",
       "country": "India",
-      "version": 202610300810,
+      "version": 202612071414,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "partial",
       "lines": 6,
-      "stations": 78,
+      "stations": 80,
       "center": [
-        19.11728,
-        72.85544
+        19.11649,
+        72.85591
       ],
       "bbox": [
         18.9,
@@ -475,8 +475,8 @@
         19.29,
         72.95
       ],
-      "size": 258048,
-      "sha256": "9727308c940956d7bd57c6256ae7b18787503faea910de15df6943fe4f6b4978",
+      "size": 270336,
+      "sha256": "76ff99abba1f741cb776c620fe0bd974ccb5c645e01cf250d5fe60854c59807f",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/mumbai.db"
     },
     {
@@ -509,7 +509,7 @@
       "name": "Navi Mumbai",
       "state": "Maharashtra",
       "country": "India",
-      "version": 202610300811,
+      "version": 202612071420,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "full",
@@ -526,7 +526,7 @@
         73.11
       ],
       "size": 147456,
-      "sha256": "4912727a0a6515032bbbaefc94d288725d9e3036e992f98745d844a3e60aeca7",
+      "sha256": "782b42d5a35276a9a870cedb6593cf819e38158ed3c0a6ba69ed2ff06b32425d",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/navi-mumbai.db"
     },
     {
@@ -534,7 +534,7 @@
       "name": "New York",
       "state": "New York",
       "country": "United States",
-      "version": 202610300815,
+      "version": 202612071423,
       "schema_version": 1,
       "quality": "scheduled",
       "timetable": "full",
@@ -551,7 +551,7 @@
         -73.73
       ],
       "size": 3907584,
-      "sha256": "7b358454c952d2c6ea588f72e5c679105690ea18e198897d54fd9891cdbf7d17",
+      "sha256": "167f444df5e87e1b51d153a3d65c5ba9f1cff21d76b7d55645be448cc76182c8",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/new-york.db",
       "valid_until": 20270515
     },
@@ -560,7 +560,7 @@
       "name": "Noida",
       "state": "Uttar Pradesh",
       "country": "India",
-      "version": 202610300816,
+      "version": 202612071425,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "partial",
@@ -577,7 +577,7 @@
         77.54
       ],
       "size": 155648,
-      "sha256": "cf02f22baed850155c1b90ebe3e5e3c84b4090675d30d998e765d2c1f10a5d5c",
+      "sha256": "a2e59a39705dd5c6d792a85a7548d5f42620180bcdf1e3644d995e1736d3c054",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/noida.db"
     },
     {
@@ -585,7 +585,7 @@
       "name": "Patna",
       "state": "Bihar",
       "country": "India",
-      "version": 202610300817,
+      "version": 202612071427,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "full",
@@ -602,7 +602,7 @@
         85.19
       ],
       "size": 147456,
-      "sha256": "c9d8b4402cfc2e5d615fe73322bf87443afa2bfbc158ced0770dd2b575ec0729",
+      "sha256": "bd6e457070230bb78a4871ccafcd97b5d0af1c5408fd05adb806ced550d53da2",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/patna.db"
     },
     {
@@ -635,7 +635,7 @@
       "name": "Riyadh",
       "state": "Riyadh Province",
       "country": "Saudi Arabia",
-      "version": 202610300818,
+      "version": 202612071432,
       "schema_version": 1,
       "quality": "approximate",
       "timetable": "none",
@@ -643,7 +643,7 @@
       "stations": 83,
       "center": [
         24.70598,
-        46.71101
+        46.71102
       ],
       "bbox": [
         24.56,
@@ -652,7 +652,7 @@
         46.87
       ],
       "size": 233472,
-      "sha256": "f7b4a4bbd2b76934b2d83f7d0b60641e9535965849462d9af4e240357bebeaf5",
+      "sha256": "35b58ced3ac1d7a52e1b743ec5f2591b7fa2236dc9caa7db04db14174d83d299",
       "url": "https://raw.githubusercontent.com/Arnav-Dugad/metropulse/main/app/src/main/assets/cities/riyadh.db"
     }
   ]
