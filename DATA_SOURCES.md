@@ -20,7 +20,7 @@ live train positions, so the only *Live* times come from your own phone's GPS wh
 |---|---|---|---|---|
 | Agra | 1 | 6 | First and last trains only: no headways published, so no departure times are shown | OpenStreetMap + operator timetables |
 | Ahmedabad – Gandhinagar | 4 | 53 | Approximate: modelled from published first/last trains and headways; some days show times unavailable | OpenStreetMap + operator timetables |
-| Bengaluru | 3 | 83 | Scheduled (estimated): official departures, per-station times modelled | [ODbL-1.0](https://github.com/Vonter/bmrcl-gtfs) |
+| Bengaluru | 4 | 88 | Scheduled (estimated): official departures, per-station times modelled | [ODbL-1.0](https://github.com/Vonter/bmrcl-gtfs) |
 | Bhopal | 1 | 8 | Approximate: modelled from published first/last trains and headways | OpenStreetMap + operator timetables |
 | Chennai | 4 | 52 | Approximate: modelled from published first/last trains and headways | OpenStreetMap + operator timetables |
 | Delhi | 11 | 253 | First and last trains only: no headways published, so no departure times are shown | OpenStreetMap + operator timetables |
